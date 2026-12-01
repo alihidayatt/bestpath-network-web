@@ -4,6 +4,7 @@ import See_all_button from "../button/See_all_button";
 import {
   DanuCircleImg,
   AldiCircleImg,
+  AgamCircleImg,
   HazrulCircleImg,
   HamdanCircleImg,
   MiftahCircleImg,
@@ -75,6 +76,12 @@ const teamMembers = [
     image: <AldiCircleImg />, 
      description: "CCNA, CCNP - EI, MTCNA, MTCRE, RCNA RS, RSE - Reyee",
     roles: ["Network Engineer", "Trainer", "Project Manager"],
+  },
+  {
+    name: "Agam Riandy",
+    image: <AgamCircleImg />,
+    description: "CCNA, JNCIA-JUNOS, RCNA-RS, MTCNA",
+    roles: ["Network Engineer", "Trainer", "Technical Leader"],
   },
   {
     name: "Mohammad Hazrul Azwar",

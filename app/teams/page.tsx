@@ -1,4 +1,4 @@
-import { DanuCircleImg, AldiCircleImg, HazrulCircleImg, HamdanCircleImg, MiftahCircleImg } from "../components/Bpn_imgs";
+import { DanuCircleImg, AldiCircleImg, AgamCircleImg, HazrulCircleImg, HamdanCircleImg, MiftahCircleImg } from "../components/Bpn_imgs";
 
 export default function Teams() {
   return (
@@ -6,7 +6,7 @@ export default function Teams() {
       <header className="page-intro" data-enter>
         <p className="eyebrow">Our team</p>
         <h1>Network engineers and trainers</h1>
-        <p className="lead">Meet the five people listed on our team, with their certifications and areas of work.</p>
+        <p className="lead">Meet the six people listed on our team, with their certifications and areas of work.</p>
       </header>
       <div className="team-grid">
         <article className="team-member" id="danu-wiyoto">
@@ -28,6 +28,16 @@ export default function Teams() {
             <li>Network Engineer</li>
             <li>Trainer</li>
             <li>Project Manager</li>
+          </ul>
+        </article>
+        <article className="team-member" id="agam-riandy">
+          <AgamCircleImg />
+          <h2>Agam Riandy</h2>
+          <p>CCNA, JNCIA-JUNOS, RCNA-RS, MTCNA</p>
+          <ul>
+            <li>Network Engineer</li>
+            <li>Trainer</li>
+            <li>Technical Leader</li>
           </ul>
         </article>
         <article className="team-member" id="mohammad-hazrul-azwar">

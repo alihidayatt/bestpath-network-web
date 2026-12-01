@@ -702,11 +702,6 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   max-height: 210px;
   object-fit: contain;
 }
-@media (min-width: 1400px) {
-  .home-team a {
-    flex-basis: calc((100% - 96px) / 5);
-  }
-}
 .partner-directory {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -1274,6 +1269,12 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   }
   .work-photo {
     height: 300px;
+  }
+  .home-team a > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3em;
   }
   .home-team img {
     max-height: 180px;

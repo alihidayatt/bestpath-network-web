@@ -9,6 +9,8 @@ const memberAnchors: Record<string, string> = {
   "2": "aldi-arya-putra-pebriana",
   aldi: "aldi-arya-putra-pebriana",
   "aldi-arya-putra-pebriana": "aldi-arya-putra-pebriana",
+  agam: "agam-riandy",
+  "agam-riandy": "agam-riandy",
   hazrul: "mohammad-hazrul-azwar",
   "mohammad-hazrul-azwar": "mohammad-hazrul-azwar",
   hamdan: "hamdan-hibatullah",

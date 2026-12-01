@@ -70,6 +70,7 @@ import epi from "./icon-component/icon/epi_ico.png";
 import aldiCircleImg from "./icon-component/img/aldi_circle_img.png";
 import aldi from "./icon-component/img/aldi_img.jpg";
 import hazrulCircleImg from "./icon-component/img/hazrul_circle_img.png";
+import agamCircleImg from "./icon-component/img/agam_circle_img.png";
 import hamdanCircleImg from "./icon-component/img/hamdan_circle_img.png";
 import miftahCircleImg from "./icon-component/img/miftah_circle_img.png";
 import fortinet from "./icon-component/icon/fortinet_ico.png";
@@ -519,6 +520,16 @@ export function AldiCircleImg() {
       width={512}
       height={512}
       alt="aldi circle image"
+    />
+  );
+}
+export function AgamCircleImg() {
+  return (
+    <Image
+      src={agamCircleImg}
+      width={512}
+      height={512}
+      alt="Agam Riandy"
     />
   );
 }

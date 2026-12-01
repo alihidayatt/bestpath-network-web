@@ -9,6 +9,7 @@ import workshop from "./components/icon-component/img/training_hypernet.jpg";
 import {
   DanuCircleImg,
   AldiCircleImg,
+  AgamCircleImg,
   HazrulCircleImg,
   HamdanCircleImg,
   MiftahCircleImg,
@@ -252,7 +253,7 @@ export default function Home() {
             <div>
               <p>
                 Our team includes network consultants, engineers, trainers and
-                a project manager.
+                project managers.
               </p>
             </div>
           </div>
@@ -272,6 +273,14 @@ export default function Home() {
             >
               <span>Aldi Arya Putra Pebriana</span>
               <AldiCircleImg />
+            </Link>
+            <Link
+              className="m-zoom"
+              href="/teams#agam-riandy"
+              aria-label="Meet Agam Riandy"
+            >
+              <span>Agam Riandy</span>
+              <AgamCircleImg />
             </Link>
             <Link
               className="m-zoom"
