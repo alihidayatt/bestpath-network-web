@@ -24,8 +24,6 @@ interface H3CData {
   lab: string;
   intended: string;
   duration: string;
-  investment: string;
-  investment_p: string;
   syllabus: string[];
   comingSoon: boolean;
 }
@@ -44,8 +42,6 @@ const h3c_data: H3CData[] = [
     goals: "Understand the principles of H3C network routing and switching technologies",
     lab: "Yes",
     intended: "Fresh graduates, NOC engineers, and people interested in IT networking",
-    investment: "2.990.000",
-    investment_p: "4.990.000",
     syllabus: syllabus_h3cners,
     comingSoon: false,
   },
@@ -62,8 +58,6 @@ const h3c_data: H3CData[] = [
     goals: "Master advanced concepts of switching, routing, and security in H3C networks",
     lab: "Yes",
     intended: "Engineers working for H3C’s agents, NOC engineers, and college students majoring in computer technology",
-    investment: "2.990.000",
-    investment_p: "4.990.000",
     syllabus: syllabus_h3cse_rs,
     comingSoon: false,
   },

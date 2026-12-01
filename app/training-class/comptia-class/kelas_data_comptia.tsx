@@ -22,8 +22,6 @@ interface comptiadata {
   lab: string;
   intended: string;
   duration: string;
-  investment: string;
-  investment_p: string;
   syllabus: string[];
   comingSoon: boolean;
 }
@@ -41,8 +39,6 @@ level: "Beginner",
 goals: "understand and implement basic network concepts and operations",
 lab: "no",
 intended: "fresh graduate, noc, engineer, people who are interested in it networking field",
-    investment: "7.990.000",
-    investment_p: "11.990.000" ,
     syllabus: syllabus_network ,
     comingSoon: false,
   },

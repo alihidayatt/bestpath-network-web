@@ -29,8 +29,6 @@ interface ruckusdata {
   lab: string;
   intended: string;
   duration: string;
-  investment: string;
-  investment_p: string;
   syllabus: string[];
   comingSoon: boolean;
 }
@@ -48,8 +46,6 @@ level: "Beginner",
 goals: "understand the architecture and key features of Ruckus ICX switches",  
 lab: "yes",  
 intended: "fresh graduate, network engineer, technicians, individuals preparing for advanced RICXI certifications",  
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_ricxi,
     comingSoon: false,
   },
@@ -66,8 +62,6 @@ goals: "configure and manage Ruckus SmartZone controllers and access points",
 lab: "yes",  
 intended: "network engineer, technicians, individuals preparing for advanced RASZA certifications",  
     duration: "3 Hari",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_rasza,
     comingSoon: false,
   },
@@ -84,8 +78,6 @@ goals: "gain expertise in configuring and deploying Ruckus products for various 
 lab: "yes",  
 intended: "fresh graduate, network engineer, technicians, individuals preparing for advanced RCNI certifications",  
     duration: "5 Hari",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_rcni,
     comingSoon: false,
   },
@@ -102,8 +94,6 @@ goals: "understand the fundamentals of Wi-Fi networks and wireless technologies"
 lab: "yes",  
 intended: "fresh graduate, network engineer, technicians",  
     duration: "5 Hari",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_rcwa,
     comingSoon: false,
   },

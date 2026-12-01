@@ -568,7 +568,8 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   letter-spacing: 1.5px;
 }
 .home-section.section {
-  height: 100svh;
+  height: auto;
+  min-height: 100svh;
   padding-top: 120px;
   padding-bottom: 72px;
 }
@@ -617,21 +618,34 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
 .work-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: 8px 24px;
+}
+/* Teks membentang di atas, lalu dua foto berukuran sama berdampingan. */
+.work-copy {
+  display: contents;
+}
+.work-copy > p,
+.work-copy > a {
+  grid-column: 1 / -1;
 }
 .work-copy > p {
-  margin-bottom: 16px;
+  margin-bottom: 8px;
   max-width: 45ch;
 }
+.work-copy > a {
+  justify-self: start;
+  margin-bottom: 16px;
+}
 .work-copy > img {
+  grid-column: 1;
   width: 100%;
-  height: 260px;
+  height: 360px;
   object-fit: cover;
-  margin-top: 24px;
   border-radius: var(--r-md);
 }
 .work-photo {
-  height: 540px;
+  grid-column: 2;
+  height: 360px;
   overflow: hidden;
   border-radius: var(--r-md);
 }
@@ -667,27 +681,38 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
 }
 .partner-directory {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-  margin-top: 32px;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: center;
+  gap: 48px;
+  margin-top: 64px;
+  padding-top: 48px;
+  border-top: 1px solid var(--line, rgba(20, 45, 50, 0.16));
 }
-.partner-directory h3 {
-  font-size: 24px;
-  margin-bottom: 8px;
+.home-section .partner-directory h3 {
+  font-size: clamp(32px, 3.4vw, 48px);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+.partner-directory p {
+  font-size: 20px;
+  margin-bottom: 20px;
 }
 .directory-links {
   display: flex;
-  gap: 24px;
+  gap: 16px 32px;
   flex-wrap: wrap;
+}
+.directory-links .text-link {
+  font-size: 18px;
 }
 .partner-marks {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: center;
-  gap: 24px;
+  gap: 32px;
 }
 .partner-marks img {
-  max-height: 64px;
+  max-height: 120px;
   width: 100%;
   object-fit: contain;
 }
@@ -819,31 +844,8 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   height: 18px;
   color: #7ce7e0;
 }
-.course-card__investment {
-  margin-top: auto;
-  padding-top: 20px;
-  border-top: 1px solid #35505b;
-}
-.course-card__investment > p:first-child {
-  margin-bottom: 6px;
-  color: #a8bdc4;
-  font-size: 13px;
-}
-.course-card__price {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 6px;
-  color: #f1f7f7;
-  font-size: 16px;
-}
-.course-card__price > span {
-  font-size: 28px;
-  line-height: 1.25;
-  letter-spacing: -0.025em;
-  font-variant-numeric: tabular-nums;
-}
 .course-card__link {
+  margin-top: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -872,6 +874,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   outline-color: #f1f7f7;
 }
 .course-card__status {
+  margin-top: auto;
   min-height: 48px;
   display: flex;
   align-items: center;
@@ -1229,7 +1232,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     height: 300px;
   }
   .work-photo {
-    height: 520px;
+    height: 300px;
   }
   .home-team {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1238,7 +1241,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     max-height: 180px;
   }
   .partner-marks {
-    max-width: 600px;
+    max-width: none;
   }
   .course-layout .prose {
     max-width: none;
@@ -1345,11 +1348,16 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     gap: 0;
     margin-bottom: 24px;
   }
+  .work-grid {
+    gap: 8px;
+  }
+  .work-copy > img,
   .work-photo {
-    height: 400px;
+    grid-column: 1;
+    height: 260px;
   }
   .work-copy > img {
-    height: auto;
+    margin-bottom: 16px;
   }
   .home-team a {
     align-items: flex-start;
@@ -1360,6 +1368,14 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   }
   .partner-marks {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .partner-marks img {
+    max-height: 96px;
+  }
+  .partner-directory {
+    margin-top: 48px;
+    padding-top: 32px;
   }
   main > .wrap {
     padding-top: calc(var(--nav) + 48px);

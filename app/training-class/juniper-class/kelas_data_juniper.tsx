@@ -33,8 +33,6 @@ interface Juniperdata {
   lab: string;
   intended: string;
   duration: string;
-  investment: string;
-  investment_p: string;
   syllabus: string[];
   comingSoon: boolean;
 }
@@ -52,8 +50,6 @@ level: "Beginner",
 goals: "learn to configure and manage junos-based devices",
 lab: "yes",
 intended: "fresh graduate, network engineer, students or graduates aspiring to work with juniper networks", 
-    investment: "1.990.000" ,
-    investment_p: "2.990.000" ,
     syllabus: syllabus_jnciajunos ,
     comingSoon: false,
   },
@@ -70,8 +66,6 @@ intended: "fresh graduate, network engineer, students or graduates aspiring to w
     goals: "develop skills in configuring, troubleshooting, and optimizing service provider networks",
     lab: "yes",
     intended: "network engineers specializing in service provider networks, it professionals, it engineers seeking to validate their advanced junos skills in the service provider domain",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_jncissp,
     comingSoon: false,
   },
@@ -88,8 +82,6 @@ level: "Intermediate",
 goals: "gain proficiency in monitoring and managing junos devices within enterprise networks",
 lab: "yes",
 intended: "network engineers who want to specialize in junos-based enterprise networks, individuals preparing for more advanced juniper certifications (e.g., jncip-ent)",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_jncisent,
     comingSoon: false,
   },

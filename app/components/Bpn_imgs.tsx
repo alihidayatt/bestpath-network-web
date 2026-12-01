@@ -103,6 +103,7 @@ import pjt from "./icon-component/icon/pjt_ico.png";
 import pln from "./icon-component/icon/pln_ico.png";
 import polri from "./icon-component/icon/polri_ico.png";
 import ruijie from "./icon-component/icon/ruijie_ico.png";
+import omada from "./icon-component/icon/omada_ico.png";
 import swa from "./icon-component/icon/swa_ico.png";
 import telkom from "./icon-component/icon/telkom_ico.png";
 import telkompcc from "./icon-component/icon/telkompcc_ico.png";
@@ -702,6 +703,9 @@ export function Polri_ico() {
 }
 export function Ruijie_ico() {
   return <Image src={ruijie} width={200} height={200} alt="ruijie image" />;
+}
+export function Omada_ico() {
+  return <Image src={omada} width={200} height={200} alt="omada image" />;
 }
 export function Swa_ico() {
   return <Image src={swa} width={200} height={200} alt="swa image" />;

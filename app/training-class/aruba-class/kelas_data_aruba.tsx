@@ -25,8 +25,6 @@ interface arubadata {
   lab: string;
   intended: string;
   duration: string;
-  investment: string;
-  investment_p: string;
   syllabus: string[];
   comingSoon: boolean;
 }
@@ -44,8 +42,6 @@ level: "Beginner",
 goals: "understand ArubaOS-Switch and the fundamentals of switching technologies",  
 lab: "yes",  
 intended: "fresh graduate, network engineer, individuals preparing for the Aruba Certified Switching Associate (ACSA)",   
-    investment: "1.990.000" ,
-    investment_p: "2.990.000" ,
     syllabus: syllabus_acsa,
     comingSoon: false,
   },
@@ -61,8 +57,6 @@ level: "Intermediate",
 goals: "configure and deploy Layer 2 and Layer 3 switching solutions using ArubaOS-Switch",  
 intended: "IT professionals, network engineer, individuals preparing for the Aruba Certified Switching Professional (ACSP)",  
     duration: "5 Hari",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     lab: "yes",
     syllabus: syllabus_acsp,
     comingSoon: false,

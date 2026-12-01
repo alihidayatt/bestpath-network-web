@@ -2,8 +2,6 @@ import Link from "next/link";
 import { type TrainingCourse, type TrainingVendor, vendorPath } from "./catalog-data";
 
 export default function CourseDetail({ course, vendor }: { course: TrainingCourse; vendor: TrainingVendor }) {
-  // Huawei's existing page publishes only the standard investment, without these terms.
-  const hasPrivateTerms = vendor.slug !== "huawei";
   const inquiry = `mailto:sales@bestpath-network.com?subject=${encodeURIComponent(`Training inquiry: ${vendor.name} ${course.title}`)}`;
 
   return (
@@ -21,12 +19,9 @@ export default function CourseDetail({ course, vendor }: { course: TrainingCours
           <dl className="course-facts">
             <div><dt>Level</dt><dd>{course.level || "Informasi tidak tersedia."}</dd></div>
             <div><dt>Duration</dt><dd>{course.duration || "Informasi tidak tersedia."} (09.00-17.00 WIB)</dd></div>
-            <div><dt>{hasPrivateTerms ? "Investment (Minimum 2 Pax)" : "Investment"}</dt><dd>Rp.{course.investment || "Informasi tidak tersedia."}</dd></div>
-            {hasPrivateTerms && <div><dt>Investment (Kelas Private)</dt><dd>Rp.{course.investment_p || "Informasi tidak tersedia."}</dd></div>}
             <div><dt>Intended For</dt><dd>{course.intended || "Informasi tidak tersedia."}</dd></div>
             <div><dt>Prerequisite</dt><dd>{course.prerequisite || "Tidak ada prerequisite."}</dd></div>
           </dl>
-          {hasPrivateTerms && <p>Catatan: Tidak Termasuk Faktur Pajak</p>}
           {!course.comingSoon && <p>Untuk reservasi jadwal, <a className="text-link" href={inquiry}>email sales@bestpath-network.com</a>.</p>}
         </section>
 

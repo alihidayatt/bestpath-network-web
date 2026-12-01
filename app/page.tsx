@@ -161,8 +161,8 @@ export default function Home() {
             <article className="offer card card--open">
               <h3>Technical training</h3>
               <p>
-                Explore vendor-specific classes. Compare levels, duration and
-                investment, then read the full syllabus.
+                Explore vendor-specific classes. Compare levels and duration, then
+                read the full syllabus.
               </p>
               <Link className="text-link" href="/training-class">
                 Browse training classes <span aria-hidden="true">↗</span>
@@ -203,7 +203,7 @@ export default function Home() {
                 technical sessions.
               </p>
               <Link className="text-link" href="/training">
-                Explore training events <span aria-hidden="true">↗</span>
+                Explore training portofolio <span aria-hidden="true">↗</span>
               </Link>
               <Image
                 src={workshop}

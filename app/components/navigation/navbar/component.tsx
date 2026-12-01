@@ -10,7 +10,7 @@ import Logo from "./Logo";
 import training from "../../icon-component/img/training_hypernet.jpg";
 
 const groups = [
-  { title: "Training", links: [["Training classes", "/training-class"], ["Training events", "/training"]] },
+  { title: "Training", links: [["Training classes", "/training-class"], ["Training portofolio", "/training"]] },
   { title: "Services", links: [["Network services", "/#services"], ["Selected work", "/#work"], ["Clients", "/clients"]] },
   { title: "Resources", links: [["Ebooks", "/ebook"]] },
   { title: "Company", links: [["About Bestpath", "/#aboutus"], ["Our team", "/teams"], ["Business partners", "/business-partners"], ["Cooperating vendors", "/cooperating-vendors"]] },

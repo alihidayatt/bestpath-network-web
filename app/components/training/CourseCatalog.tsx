@@ -34,7 +34,7 @@ export default function CourseCatalog({
       <header className="page-intro" data-enter>
         <p className="eyebrow">Technical training</p>
         <h1>{vendor ? `${vendor.name} training classes` : "Find your training class"}</h1>
-        <p className="lead">Compare course levels, duration and investment, then review the full syllabus.</p>
+        <p className="lead">Compare course levels and duration, then review the full syllabus.</p>
         {vendor && <Link className="text-link" href="/training-class">Browse all training classes</Link>}
       </header>
 
@@ -83,10 +83,6 @@ export default function CourseCatalog({
                 <div className="course-card__meta">
                   {course.level && <span><AcademicCapIcon aria-hidden="true" />{course.level}</span>}
                   <span><ClockIcon aria-hidden="true" />{course.duration || "Duration not available"}</span>
-                </div>
-                <div className="course-card__investment">
-                  <p>Investment</p>
-                  <p className="course-card__price">{course.investment ? <>Rp<span>{course.investment}</span></> : "Informasi tidak tersedia."}</p>
                 </div>
                 {course.comingSoon ? (
                   <p className="course-card__status">Coming Soon</p>

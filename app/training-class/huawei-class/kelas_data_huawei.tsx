@@ -22,8 +22,6 @@ interface huaweidata {
   lab: string;
   intended: string;
   duration: string;
-  investment: string;
-  investment_p: string;
   syllabus: string[];
   comingSoon: boolean;
 }
@@ -41,8 +39,6 @@ level: "beginner",
 goals: "build a strong foundation in data communication technologies",
 lab: "yes",
 intended: "fresh graduate, network engineer, technicians, individuals preparing for advanced huawei certifications",
-    investment: "2.990.000" ,
-    investment_p: "4.990.000" ,
     syllabus: syllabus_hciadatacom ,
     comingSoon: false,
   },
