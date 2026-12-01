@@ -36,7 +36,7 @@ export default function Navbar() {
     <header className="nav nav-mega site-nav" data-scrolled={scrolled}>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <div className="wrap nav__bar">
-        <Logo white={!scrolled} />
+        <Logo white={pathname === "/" && !scrolled} />
         <nav className="desktop-navigation" aria-label="Main navigation">
           {groups.map(group => (
             <Menu as="div" className="site-menu" key={group.title}>
