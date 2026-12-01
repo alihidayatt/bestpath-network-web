@@ -11,6 +11,7 @@ import {
   AldiCircleImg,
   HazrulCircleImg,
   HamdanCircleImg,
+  MiftahCircleImg,
   Cisco_ico,
   Mikrotik_ico,
   Fortinet_ico,
@@ -238,19 +239,21 @@ export default function Home() {
             and the people behind it.
           </h2>
           <div className="company-intro" id="company">
-            <p className="lead">
-              Bestpath Network works across planning, implementation and
-              maintenance, alongside technical training.
-            </p>
             <div>
-              <p>
-                Our team includes network consultants, engineers, trainers and
-                a project manager.
+              <p className="lead">
+                Bestpath Network works across planning, implementation and
+                maintenance, alongside technical training.
               </p>
               <Link className="text-link" href="/teams">
                 Meet the team and review credentials{" "}
                 <span aria-hidden="true">↗</span>
               </Link>
+            </div>
+            <div>
+              <p>
+                Our team includes network consultants, engineers, trainers and
+                a project manager.
+              </p>
             </div>
           </div>
           <div className="home-team" aria-label="Bestpath team">
@@ -285,6 +288,14 @@ export default function Home() {
             >
               <span>Hamdan Hibatullah</span>
               <HamdanCircleImg />
+            </Link>
+            <Link
+              className="m-zoom"
+              href="/teams#miftah-rafid-syahrial"
+              aria-label="Meet Miftah Rafid Syahrial"
+            >
+              <span>Miftah Rafid Syahrial</span>
+              <MiftahCircleImg />
             </Link>
           </div>
           <div className="partner-directory" id="partners">

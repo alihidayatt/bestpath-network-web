@@ -13,6 +13,8 @@ const memberAnchors: Record<string, string> = {
   "mohammad-hazrul-azwar": "mohammad-hazrul-azwar",
   hamdan: "hamdan-hibatullah",
   "hamdan-hibatullah": "hamdan-hibatullah",
+  miftah: "miftah-rafid-syahrial",
+  "miftah-rafid-syahrial": "miftah-rafid-syahrial",
 };
 
 export default async function Member({ params }: { params: Promise<{ memberId: string }> }) {
