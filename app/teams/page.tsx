@@ -1,4 +1,4 @@
-import { DanuCircleImg, AldiCircleImg } from "../components/Bpn_imgs";
+import { DanuCircleImg, AldiCircleImg, HazrulCircleImg, HamdanCircleImg } from "../components/Bpn_imgs";
 
 export default function Teams() {
   return (
@@ -6,7 +6,7 @@ export default function Teams() {
       <header className="page-intro" data-enter>
         <p className="eyebrow">Our team</p>
         <h1>Network engineers and trainers</h1>
-        <p className="lead">Meet the two people listed on our team, with their certifications and areas of work.</p>
+        <p className="lead">Meet the four people listed on our team, with their certifications and areas of work.</p>
       </header>
       <div className="team-grid">
         <article className="team-member" id="danu-wiyoto">
@@ -29,6 +29,16 @@ export default function Teams() {
             <li>Trainer</li>
             <li>Project Manager</li>
           </ul>
+        </article>
+        <article className="team-member" id="mohammad-hazrul-azwar">
+          <HazrulCircleImg />
+          <h2>Mohammad Hazrul Azwar</h2>
+          <p>MTCNA, Networking Essentials, CCNAv7: Introduction to Networks, CCNA, OCNA: Routing &amp; Switching, OCNA: Wireless, VCSA 3, Omada Master, RCNA: Routing &amp; Switching, RCNA: Wireless Local Area Network</p>
+        </article>
+        <article className="team-member" id="hamdan-hibatullah">
+          <HamdanCircleImg />
+          <h2>Hamdan Hibatullah</h2>
+          <p>RCNA-WLAN, RCNA-R&amp;S</p>
         </article>
       </div>
     </div>

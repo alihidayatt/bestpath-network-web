@@ -4,6 +4,8 @@ import See_all_button from "../button/See_all_button";
 import {
   DanuCircleImg,
   AldiCircleImg,
+  HazrulCircleImg,
+  HamdanCircleImg,
 } from "../Bpn_imgs";
 
 export default function Our_company() {
@@ -72,5 +74,18 @@ const teamMembers = [
     image: <AldiCircleImg />, 
      description: "CCNA, CCNP - EI, MTCNA, MTCRE, RCNA RS, RSE - Reyee",
     roles: ["Network Engineer", "Trainer", "Project Manager"],
+  },
+  {
+    name: "Mohammad Hazrul Azwar",
+    image: <HazrulCircleImg />,
+    description:
+      "MTCNA, Networking Essentials, CCNAv7: Introduction to Networks, CCNA, OCNA: Routing & Switching, OCNA: Wireless, VCSA 3, Omada Master, RCNA: Routing & Switching, RCNA: Wireless Local Area Network",
+    roles: [],
+  },
+  {
+    name: "Hamdan Hibatullah",
+    image: <HamdanCircleImg />,
+    description: "RCNA-WLAN, RCNA-R&S",
+    roles: [],
   },
 ];

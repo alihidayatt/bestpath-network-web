@@ -69,6 +69,8 @@ import djp from "./icon-component/icon/djp_ico.png";
 import epi from "./icon-component/icon/epi_ico.png";
 import aldiCircleImg from "./icon-component/img/aldi_circle_img.png";
 import aldi from "./icon-component/img/aldi_img.jpg";
+import hazrulCircleImg from "./icon-component/img/hazrul_circle_img.png";
+import hamdanCircleImg from "./icon-component/img/hamdan_circle_img.png";
 import fortinet from "./icon-component/icon/fortinet_ico.png";
 import fresscom from "./icon-component/icon/fresscom_ico.png";
 import h3cIco from "./icon-component/icon/h3c_ico.png";
@@ -516,6 +518,26 @@ export function AldiCircleImg() {
       width={512}
       height={512}
       alt="aldi circle image"
+    />
+  );
+}
+export function HazrulCircleImg() {
+  return (
+    <Image
+      src={hazrulCircleImg}
+      width={512}
+      height={512}
+      alt="Mohammad Hazrul Azwar"
+    />
+  );
+}
+export function HamdanCircleImg() {
+  return (
+    <Image
+      src={hamdanCircleImg}
+      width={512}
+      height={512}
+      alt="Hamdan Hibatullah"
     />
   );
 }

@@ -9,6 +9,8 @@ import workshop from "./components/icon-component/img/training_hypernet.jpg";
 import {
   DanuCircleImg,
   AldiCircleImg,
+  HazrulCircleImg,
+  HamdanCircleImg,
   Cisco_ico,
   Mikrotik_ico,
   Fortinet_ico,
@@ -267,6 +269,22 @@ export default function Home() {
             >
               <span>Aldi Arya Putra Pebriana</span>
               <AldiCircleImg />
+            </Link>
+            <Link
+              className="m-zoom"
+              href="/teams#mohammad-hazrul-azwar"
+              aria-label="Meet Mohammad Hazrul Azwar"
+            >
+              <span>Mohammad Hazrul Azwar</span>
+              <HazrulCircleImg />
+            </Link>
+            <Link
+              className="m-zoom"
+              href="/teams#hamdan-hibatullah"
+              aria-label="Meet Hamdan Hibatullah"
+            >
+              <span>Hamdan Hibatullah</span>
+              <HamdanCircleImg />
             </Link>
           </div>
           <div className="partner-directory" id="partners">

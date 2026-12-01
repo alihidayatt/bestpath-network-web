@@ -683,13 +683,14 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
 }
 .home-team {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
-  max-width: 640px;
 }
 .home-team a {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 16px;
   font-size: 18px;
 }
@@ -1267,7 +1268,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     height: 300px;
   }
   .home-team {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .home-team img {
     max-height: 180px;
@@ -1399,7 +1400,15 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     grid-row: 6;
   }
   .home-team a {
-    align-items: flex-start;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  /* Tinggi dua baris agar foto tetap sejajar saat nama terbagi dua baris. */
+  .home-team a > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3em;
   }
   .home-team img {
     max-height: 160px;
