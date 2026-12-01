@@ -2,7 +2,7 @@ import Link from "next/link";
 import { type TrainingCourse, type TrainingVendor, vendorPath } from "./catalog-data";
 
 export default function CourseDetail({ course, vendor }: { course: TrainingCourse; vendor: TrainingVendor }) {
-  const inquiry = `mailto:sales@bestpath-network.com?subject=${encodeURIComponent(`Training inquiry: ${vendor.name} ${course.title}`)}`;
+  const inquiry = `mailto:ernawati@bestpath-network.com?subject=${encodeURIComponent(`Training inquiry: ${vendor.name} ${course.title}`)}`;
 
   return (
     <div className="wrap">
@@ -22,7 +22,7 @@ export default function CourseDetail({ course, vendor }: { course: TrainingCours
             <div><dt>Intended For</dt><dd>{course.intended || "Informasi tidak tersedia."}</dd></div>
             <div><dt>Prerequisite</dt><dd>{course.prerequisite || "Tidak ada prerequisite."}</dd></div>
           </dl>
-          {!course.comingSoon && <p>Untuk reservasi jadwal, <a className="text-link" href={inquiry}>email sales@bestpath-network.com</a>.</p>}
+          {!course.comingSoon && <p>Untuk reservasi jadwal, <a className="text-link" href={inquiry}>email ernawati@bestpath-network.com</a>.</p>}
         </section>
 
         <div className="prose">

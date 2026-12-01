@@ -15,9 +15,10 @@ import {
   MiftahCircleImg,
   Cisco_ico,
   Mikrotik_ico,
-  Fortinet_ico,
-  Juniper_ico,
+  Omada_ico,
+  Ruijie_ico,
 } from "./components/Bpn_imgs";
+import { ebook_data } from "./ebook/ebook_data";
 
 export default function Home() {
   return (
@@ -43,14 +44,19 @@ export default function Home() {
               <div className="btn-row">
                 <a
                   className="btn btn--primary btn--xl btn--email"
-                  href="mailto:sales@bestpath-network.com"
+                  href="mailto:ernawati@bestpath-network.com"
                 >
                   <EnvelopeIcon aria-hidden="true" />
                   Discuss your project
                 </a>
-                <Link className="btn btn--secondary" href="/training-class">
-                  Find training classes
-                </Link>
+                <div className="btn-stack">
+                  <Link className="btn btn--secondary" href="/training-class">
+                    Find our training classes
+                  </Link>
+                  <Link className="btn btn--secondary" href="/ebook">
+                    Find our ebooks
+                  </Link>
+                </div>
               </div>
               <p className="hero-fact">
                 <strong>9 vendor families.</strong> Infrastructure, security and
@@ -148,7 +154,7 @@ export default function Home() {
               </p>
               <a
                 className="text-link"
-                href="mailto:sales@bestpath-network.com?subject=Network%20services%20inquiry"
+                href="mailto:ernawati@bestpath-network.com?subject=Network%20services%20inquiry"
               >
                 Discuss a network project <span aria-hidden="true">↗</span>
               </a>
@@ -230,6 +236,38 @@ export default function Home() {
 
       <section
         className="section home-section ground-surface"
+        id="ebooks"
+        aria-labelledby="ebooks-heading"
+      >
+        <div className="wrap">
+          <h2 id="ebooks-heading">Ebooks for network engineers.</h2>
+          <div className="ebook-intro">
+            <p className="lead">
+              Handbooks, workbooks and career guides. Read each synopsis and
+              find the download or purchase options.
+            </p>
+            <Link className="text-link" href="/ebook">
+              Browse all {ebook_data.length} ebooks <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
+          <div className="ebook-shelf">
+            {ebook_data.slice(0, 5).map((book) => (
+              <Link
+                key={book.id}
+                className="ebook-shelf__item"
+                href={`/ebook/${book.id}`}
+                aria-label={`Read ebook details: ${book.title}`}
+              >
+                <div className="book-cover">{book.frontImg}</div>
+                <span>{book.title}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="section home-section"
         id="aboutus"
         aria-labelledby="about-heading"
       >
@@ -321,10 +359,10 @@ export default function Home() {
               </div>
             </div>
             <div className="partner-marks">
+              <Omada_ico />
+              <Ruijie_ico />
               <Cisco_ico />
               <Mikrotik_ico />
-              <Fortinet_ico />
-              <Juniper_ico />
             </div>
           </div>
         </div>

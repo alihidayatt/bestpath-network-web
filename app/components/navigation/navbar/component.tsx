@@ -48,7 +48,7 @@ export default function Navbar() {
           ))}
         </nav>
         <div className="site-nav-actions">
-          <a className="btn btn--secondary btn--email nav-inquiry" href="mailto:sales@bestpath-network.com"><EnvelopeIcon aria-hidden="true" />Email sales</a>
+          <a className="btn btn--secondary btn--email nav-inquiry" href="mailto:ernawati@bestpath-network.com"><EnvelopeIcon aria-hidden="true" />Email sales</a>
           <button className="mobile-toggle" type="button" aria-label="Open navigation menu" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(true)}><Bars3Icon aria-hidden="true" /></button>
         </div>
       </div>
@@ -58,7 +58,7 @@ export default function Navbar() {
           <DialogTitle className="sr-only">Site navigation</DialogTitle>
           <nav aria-label="Mobile navigation">
             {groups.map(group => <div className="mobile-group" key={group.title}><p>{group.title}</p>{group.links.map(([label, href]) => <Link key={href} href={href} onClick={() => setOpen(false)} aria-current={pathname === href ? "page" : undefined}>{label}<span aria-hidden="true">↗</span></Link>)}</div>)}
-            <a className="btn btn--secondary btn--email" href="mailto:sales@bestpath-network.com" onClick={() => setOpen(false)}><EnvelopeIcon aria-hidden="true" />Email sales</a>
+            <a className="btn btn--secondary btn--email" href="mailto:ernawati@bestpath-network.com" onClick={() => setOpen(false)}><EnvelopeIcon aria-hidden="true" />Email sales</a>
           </nav>
         </DialogPanel>
       </Dialog>

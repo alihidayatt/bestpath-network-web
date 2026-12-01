@@ -570,7 +570,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
 .home-section.section {
   height: auto;
   min-height: 100svh;
-  padding-top: 120px;
+  padding-top: 64px;
   padding-bottom: 72px;
 }
 .home-section h2 {
@@ -701,6 +701,54 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   width: 100%;
   max-height: 210px;
   object-fit: contain;
+}
+/* Tombol training dan ebook ditumpuk vertikal. */
+.home-hero .btn-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+.ebook-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  max-width: 56ch;
+  margin-bottom: 40px;
+}
+.ebook-shelf {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+}
+.ebook-shelf__item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.home-section#ebooks.section {
+  min-height: 0;
+}
+.ebook-shelf__item .book-cover {
+  height: 260px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 0;
+  background: transparent;
+}
+.ebook-shelf__item .book-cover img {
+  max-height: 100%;
+  max-width: 100%;
+}
+.ebook-shelf__item > span {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .partner-directory {
   display: grid;
@@ -1246,7 +1294,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   .home-section.section {
     height: auto;
     min-height: 100svh;
-    padding: 96px 0 64px;
+    padding: 56px 0 64px;
   }
   .course-layout,
   .ebook-layout,
@@ -1275,6 +1323,9 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     align-items: center;
     justify-content: center;
     min-height: 3em;
+  }
+  .ebook-shelf {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .home-team img {
     max-height: 180px;
@@ -1333,7 +1384,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
   .home-section .offer.card h3 {
     font-size: 24px;
   }
-  .home-hero .btn-row > .btn--secondary {
+  .home-hero .btn-row .btn--secondary {
     padding-inline: 0;
   }
   .home-hero .eyebrow {
@@ -1372,7 +1423,7 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     flex-basis: calc((100% - 24px) / 2);
   }
   .home-section.section {
-    padding: 80px 0 48px;
+    padding: 48px 0 48px;
   }
   .home-section h2 {
     margin-bottom: 32px;
@@ -1414,6 +1465,16 @@ html[data-motion="off"] .network-fabric__hub > circle:first-child {
     align-items: center;
     justify-content: center;
     min-height: 3em;
+  }
+  .ebook-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .ebook-shelf__item .book-cover {
+    height: 220px;
+  }
+  .ebook-shelf__item:nth-child(5) {
+    display: none;
   }
   .home-team img {
     max-height: 160px;
