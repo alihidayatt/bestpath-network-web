@@ -9,12 +9,6 @@ const memberAnchors: Record<string, string> = {
   "2": "aldi-arya-putra-pebriana",
   aldi: "aldi-arya-putra-pebriana",
   "aldi-arya-putra-pebriana": "aldi-arya-putra-pebriana",
-  "3": "damar-galih-kalicki",
-  damar: "damar-galih-kalicki",
-  "damar-galih-kalicki": "damar-galih-kalicki",
-  "4": "angga-daffa-prasetya",
-  angga: "angga-daffa-prasetya",
-  "angga-daffa-prasetya": "angga-daffa-prasetya",
 };
 
 export default async function Member({ params }: { params: Promise<{ memberId: string }> }) {

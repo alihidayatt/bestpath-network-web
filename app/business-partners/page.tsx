@@ -7,7 +7,7 @@ export default function BusinessPartners() {
         <p className="eyebrow">Business relationships</p>
         <h1>Business partners</h1>
       </header>
-      <div className="logo-grid" aria-label="Business partner logos">
+      <div className="logo-grid logo-grid--three-two" aria-label="Business partner logos">
         <Fresscom_ico />
         <Topas_ico />
         <Epi_ico />

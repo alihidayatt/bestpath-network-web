@@ -15,18 +15,6 @@ export default function Clients() {
         <h1>Clients and data center work</h1>
         <p className="lead">Our existing client directory and photographs of data center work, grouped for reference.</p>
       </header>
-      <section className="content-section" aria-labelledby="data-center-heading">
-        <h2 className="section-heading" id="data-center-heading">Data center</h2>
-        <div className="photo-grid">
-          <Dc_sipil_img />
-          <Dc_sipil2_img />
-          <Dc_jip_img />
-          <Dc_ikn_img />
-          <Dc_basic_img />
-          <Dc_pupr_img />
-          <Dc_noc_img />
-        </div>
-      </section>
       <section className="content-section" aria-labelledby="government-heading">
         <h2 className="section-heading" id="government-heading">Government</h2>
         <div className="logo-grid">
@@ -59,6 +47,18 @@ export default function Clients() {
           <Asdp_ico />
           <Wika_ico />
           <Pertamina_ico />
+        </div>
+      </section>
+      <section className="content-section" aria-labelledby="data-center-heading">
+        <h2 className="section-heading" id="data-center-heading">Data center</h2>
+        <div className="photo-grid">
+          <Dc_sipil_img />
+          <Dc_sipil2_img />
+          <Dc_jip_img />
+          <Dc_ikn_img />
+          <Dc_basic_img />
+          <Dc_pupr_img />
+          <Dc_noc_img />
         </div>
       </section>
     </div>

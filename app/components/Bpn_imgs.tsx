@@ -56,8 +56,6 @@ import ciscoMpls from "./icon-component/icon/cisco_mpls_ico.png";
 import ciscoSrmpls from "./icon-component/icon/cisco_srmpls_ico.png";
 import ciscoSrv6 from "./icon-component/icon/cisco_srv6_ico.png";
 import ciscoVxlan from "./icon-component/icon/cisco_vxlan_ico.png";
-import damarCircleImg from "./icon-component/img/damar_circle_img.png";
-import damar from "./icon-component/img/damar_img.png";
 import danuCircleImg from "./icon-component/img/danu_circle_img.png";
 import danu from "./icon-component/img/danu_img.png";
 import dc_basic_img from "./icon-component/img/dc_basic.jpg";
@@ -132,8 +130,6 @@ import training_politala_img from "./icon-component/img/training_politala.jpg";
 import training_ptcc_img from "./icon-component/img/training_ptcc.jpg";
 import training_singapore_mpls_img from "./icon-component/img/training_singapore_mpls.jpg";
 import training_trainocate_img from "./icon-component/img/training_trainocate.jpg";
-import anggaCircleImg from "./icon-component/img/angga_circle_img.png";
-import angga from "./icon-component/img/angga_img.jpg";
 import wika from "./icon-component/icon/wika_ico.png";
 import workshop_img from "./icon-component/img/workshop.jpg";
 import ebook_bgec_img from "./icon-component/img/ebook_bgec.jpg";
@@ -467,19 +463,6 @@ export function Cisco_vxlan_ico() {
   );
 }
 
-export function DamarCircleImg() {
-  return (
-    <Image
-      src={damarCircleImg}
-      width={512}
-      height={512}
-      alt="damar circle image"
-    />
-  );
-}
-export function Damar_img() {
-  return <Image src={damar} width={400} height={400} alt="damar image" />;
-}
 export function DanuCircleImg() {
   return (
     <Image
@@ -935,14 +918,6 @@ export function Training_trainocate_img() {
       alt="training trainocate img"
     />
   );
-}
-export function AnggaCircleImg() {
-  return (
-    <Image src={anggaCircleImg} width={512} height={512} alt="angga circle image" />
-  );
-}
-export function angga_img() {
-  return <Image src={angga} width={400} height={400} alt="angga image" />;
 }
 export function Wika_ico() {
   return <Image src={wika} width={200} height={200} alt="wika image" />;

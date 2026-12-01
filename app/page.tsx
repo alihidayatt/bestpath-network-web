@@ -9,8 +9,6 @@ import workshop from "./components/icon-component/img/training_hypernet.jpg";
 import {
   DanuCircleImg,
   AldiCircleImg,
-  DamarCircleImg,
-  AnggaCircleImg,
   Cisco_ico,
   Mikrotik_ico,
   Fortinet_ico,
@@ -187,10 +185,6 @@ export default function Home() {
         <div className="wrap">
           <div className="section-head section-head--row">
             <h2 id="work-heading">Network work, in practice.</h2>
-            <Link className="text-link" href="/clients">
-              Explore clients and data center work{" "}
-              <span aria-hidden="true">↗</span>
-            </Link>
           </div>
           <div className="work-grid">
             <div className="work-copy">
@@ -211,6 +205,10 @@ export default function Home() {
                 sizes="(min-width: 1024px) 35vw, 100vw"
               />
             </div>
+            <Link className="text-link work-clients-link" href="/clients">
+              Explore clients and data center work{" "}
+              <span aria-hidden="true">↗</span>
+            </Link>
             <figure
               className="develop work-photo"
               data-moment="picture-develops"
@@ -245,7 +243,7 @@ export default function Home() {
             <div>
               <p>
                 Our team includes network consultants, engineers, trainers and
-                an IT security engineer.
+                a project manager.
               </p>
               <Link className="text-link" href="/teams">
                 Meet the team and review credentials{" "}
@@ -269,22 +267,6 @@ export default function Home() {
             >
               <span>Aldi Arya Putra Pebriana</span>
               <AldiCircleImg />
-            </Link>
-            <Link
-              className="m-zoom"
-              href="/teams#damar-galih-kalicki"
-              aria-label="Meet Damar Galih Kalicki"
-            >
-              <span>Damar Galih Kalicki</span>
-              <DamarCircleImg />
-            </Link>
-            <Link
-              className="m-zoom"
-              href="/teams#angga-daffa-prasetya"
-              aria-label="Meet Angga Daffa Prasetya"
-            >
-              <span>Angga Daffa Prasetya</span>
-              <AnggaCircleImg />
             </Link>
           </div>
           <div className="partner-directory" id="partners">
