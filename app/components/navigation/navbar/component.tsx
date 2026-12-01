@@ -18,7 +18,14 @@ const groups = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
+  useEffect(() => {
+    const updateScrolled = () => setScrolled(window.scrollY > 0);
+    updateScrolled();
+    window.addEventListener("scroll", updateScrolled, { passive: true });
+    return () => window.removeEventListener("scroll", updateScrolled);
+  }, []);
   useEffect(() => {
     const media = window.matchMedia("(min-width: 1024px)");
     const closeOnDesktop = () => { if (media.matches) setOpen(false); };
@@ -26,10 +33,10 @@ export default function Navbar() {
     return () => media.removeEventListener("change", closeOnDesktop);
   }, []);
   return (
-    <header className="nav nav-mega site-nav">
+    <header className="nav nav-mega site-nav" data-scrolled={scrolled}>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <div className="wrap nav__bar">
-        <Logo />
+        <Logo white={!scrolled} />
         <nav className="desktop-navigation" aria-label="Main navigation">
           {groups.map(group => (
             <Menu as="div" className="site-menu" key={group.title}>

@@ -9,8 +9,6 @@ import workshop from "./components/icon-component/img/training_hypernet.jpg";
 import {
   DanuCircleImg,
   AldiCircleImg,
-  DamarCircleImg,
-  AnggaCircleImg,
   Cisco_ico,
   Mikrotik_ico,
   Fortinet_ico,
@@ -55,10 +53,7 @@ export default function Home() {
                 hands-on training.
               </p>
             </div>
-            <div
-              className="network-fabric"
-              data-m-loop
-            >
+            <div className="network-fabric" data-m-loop>
               <svg
                 viewBox="0 0 560 560"
                 fill="none"
@@ -70,7 +65,14 @@ export default function Home() {
                     <stop stopColor="#52d9d0" stopOpacity=".18" />
                     <stop offset="1" stopColor="#52d9d0" stopOpacity="0" />
                   </radialGradient>
-                  <linearGradient id="fabric-route" x1="90" y1="140" x2="470" y2="440" gradientUnits="userSpaceOnUse">
+                  <linearGradient
+                    id="fabric-route"
+                    x1="90"
+                    y1="140"
+                    x2="470"
+                    y2="440"
+                    gradientUnits="userSpaceOnUse"
+                  >
                     <stop stopColor="#7ce7e0" stopOpacity=".15" />
                     <stop offset=".5" stopColor="#a8fff0" />
                     <stop offset="1" stopColor="#70b8ed" stopOpacity=".35" />
@@ -93,7 +95,17 @@ export default function Home() {
                   <path d="M64 280H158Q206 280 206 232M354 338V282Q354 260 376 260H450Q484 260 484 294V344" />
                 </g>
                 <g className="network-fabric__nodes">
-                  {[[96, 174], [200, 112], [338, 90], [458, 190], [484, 344], [392, 460], [226, 490], [96, 384], [64, 280]].map(([cx, cy]) => (
+                  {[
+                    [96, 174],
+                    [200, 112],
+                    [338, 90],
+                    [458, 190],
+                    [484, 344],
+                    [392, 460],
+                    [226, 490],
+                    [96, 384],
+                    [64, 280],
+                  ].map(([cx, cy]) => (
                     <g key={`${cx}-${cy}`}>
                       <circle cx={cx} cy={cy} r="10" />
                       <circle cx={cx} cy={cy} r="3" />
@@ -117,8 +129,12 @@ export default function Home() {
                   <circle cx="258" cy="394" r="4" />
                 </g>
                 <g className="network-fabric__labels">
-                  <text x="206" y="305" textAnchor="middle">NETWORK SERVICES</text>
-                  <text x="354" y="411" textAnchor="middle">ENGINEER TRAINING</text>
+                  <text x="206" y="305" textAnchor="middle">
+                    NETWORK SERVICES
+                  </text>
+                  <text x="354" y="411" textAnchor="middle">
+                    ENGINEER TRAINING
+                  </text>
                 </g>
               </svg>
             </div>
@@ -269,22 +285,6 @@ export default function Home() {
             >
               <span>Aldi Arya Putra Pebriana</span>
               <AldiCircleImg />
-            </Link>
-            <Link
-              className="m-zoom"
-              href="/teams#damar-galih-kalicki"
-              aria-label="Meet Damar Galih Kalicki"
-            >
-              <span>Damar Galih Kalicki</span>
-              <DamarCircleImg />
-            </Link>
-            <Link
-              className="m-zoom"
-              href="/teams#angga-daffa-prasetya"
-              aria-label="Meet Angga Daffa Prasetya"
-            >
-              <span>Angga Daffa Prasetya</span>
-              <AnggaCircleImg />
             </Link>
           </div>
           <div className="partner-directory" id="partners">
